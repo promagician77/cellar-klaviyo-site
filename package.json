@@ -1,0 +1,9 @@
+{
+  "name": "cellar-klaviyo-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static demo: a winery's Klaviyo flows replayed through two setups. No build step.",
+  "scripts": {
+    "start": "node init && node -e \"console.log('Static site: deploy this folder as-is, or serve it with any static server.')\""
+  }
+}

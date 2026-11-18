@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Klaviyo plan for a Tasmanian family winery</title>
+<meta name="description" content="A working model of a winery's Klaviyo account: the same eight weeks replayed through a basic setup and a recommended one.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="frame">
+  <aside class="rail" aria-label="Sections">
+    <p class="rail-title">Klaviyo plan for a Tasmanian family winery</p>
+    <p class="rail-by">Prepared by Santiago</p>
+    <nav>
+      <ol>
+        <li><a href="#follow">Follow one customer</a></li>
+        <li><a href="#problems">What goes wrong</a></li>
+        <li><a href="#flows">The flows</a></li>
+        <li><a href="#segments">Segments</a></li>
+        <li><a href="#templates">Template check</a></li>
+        <li><a href="#christmas">Christmas from Tasmania</a></li>
+        <li><a href="#measured">Measured</a></li>
+      </ol>
+    </nav>
+  </aside>
+
+  <main id="main">
+    <header class="hero" id="follow">
+      <h1>Club members, cellar-door visitors and online buyers each need different emails.</h1>
+      <p class="lede">This is a working model of a family winery's Klaviyo account: about 9,600 contacts, a wine club, a cellar door and an online store. The same eight weeks of sign-ups, checkouts, orders and club cases run through two setups: a basic one built from Klaviyo's templates, and the one I would build. The list is synthetic; your Klaviyo and store exports replace it.</p>
+
+      <div class="persona-pick" role="radiogroup" aria-label="Choose a customer to follow" id="persona-pick"></div>
+      <p class="persona-who" id="persona-who"></p>
+      <div class="compare">
+        <section class="lane" aria-labelledby="lane-basic-h">
+          <h2 class="lane-h" id="lane-basic-h">Basic setup</h2>
+          <ol class="timeline" id="lane-basic"></ol>
+        </section>
+        <section class="lane" aria-labelledby="lane-rec-h">
+          <h2 class="lane-h" id="lane-rec-h">Recommended setup</h2>
+          <ol class="timeline" id="lane-rec"></ol>
+        </section>
+      </div>
+      <p class="whole-list" id="whole-list"></p>
+    </header>
+
+    <section class="band" id="problems" aria-labelledby="problems-h">
+      <h2 id="problems-h">What goes wrong in a basic setup</h2>
+      <p class="section-lede">Most of it comes from two facts. Half the list can't be marketed to without risk, and Klaviyo sees club cases and cellar-door sales as ordinary orders unless told otherwise.</p>
+
+      <h3>Who is on the list</h3>
+      <div class="stack-wrap">
+        <div class="stack" id="stack" role="group" aria-label="Who is on the list" aria-describedby="stack-caption"></div>
+        <ul class="legend" id="stack-legend"></ul>
+        <p class="caption" id="stack-caption"></p>
+        <div class="tip" id="stack-tip" role="tooltip" hidden></div>
+      </div>
+      <details class="table-toggle">
+        <summary>Show the list by group</summary>
+        <div class="scroll" tabindex="0" role="region" aria-label="List by group"><table class="data" id="groups-table"></table></div>
+      </details>
+
+      <h3>Problems in eight weeks of email</h3>
+      <div class="scroll" tabindex="0" role="region" aria-label="Problems by type"><table class="data misfires" id="misfire-table"></table></div>
+      <p class="caption" id="misfire-caption"></p>
+    </section>
+
+    <section class="band" id="flows" aria-labelledby="flows-h">
+      <h2 id="flows-h">The flows, in Klaviyo's terms</h2>
+      <p class="section-lede">Welcome, abandoned checkout and post-purchase, plus two club flows so members stop getting messages meant for strangers. Each filter below is a setting you can find in the flow's trigger. Order confirmations and delivery notices stay with the store, as plain order emails with no promotions in them.</p>
+      <div class="flow-grid" id="flow-grid"></div>
+    </section>
+
+    <section class="band" id="segments" aria-labelledby="segments-h">
+      <h2 id="segments-h">Segments that do the work</h2>
+      <p class="section-lede">Counted on the model list as of 16 November 2026. "Marketable" is the base for every campaign: subscribed, with a record of how they joined, and an age check.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Segments"><table class="data seg" id="seg-table"></table></div>
+      <h3>When to send a reorder email</h3>
+      <p id="reorder-lede"></p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Reorder timing"><table class="data" id="reorder-table"></table></div>
+      <p class="caption" id="reorder-note"></p>
+    </section>
+
+    <section class="band" id="templates" aria-labelledby="templates-h">
+      <h2 id="templates-h">Template check</h2>
+      <p class="section-lede">Paste any email's HTML, or pick a sample. The checks run in your browser; nothing is sent anywhere. They flag things for review, and are not legal advice.</p>
+      <div class="lint">
+        <div class="lint-in">
+          <label for="sample">Sample</label>
+          <select id="sample"></select>
+          <fieldset class="kind">
+            <legend>This email is</legend>
+            <label><input type="radio" name="kind" value="marketing" checked> a marketing email</label>
+            <label><input type="radio" name="kind" value="transactional"> an order or delivery email</label>
+          </fieldset>
+          <label for="html-input">HTML</label>
+          <textarea id="html-input" spellcheck="false" rows="12"></textarea>
+        </div>
+        <div class="lint-out" aria-live="polite">
+          <p class="lint-sum" id="lint-sum"></p>
+          <ul class="checks" id="lint-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="christmas" aria-labelledby="christmas-h">
+      <h2 id="christmas-h">Christmas from Tasmania</h2>
+      <p class="section-lede">Parcels leave the island earlier than mainland retailers' do. Each state gets its own "last day to order" email, worked back from Australia Post's 2026 Parcel Post dates for items sent from Tasmania. If you ship by courier, put their dates in instead.</p>
+      <div class="cut-controls">
+        <label for="pack-days">Business days to pick, pack and lodge an order</label>
+        <select id="pack-days"><option>0</option><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select>
+      </div>
+      <div class="scroll" tabindex="0" role="region" aria-label="Christmas cut-offs by state"><table class="data" id="cut-table"></table></div>
+      <h3>Reminder sends</h3>
+      <ol class="sends" id="cut-sends"></ol>
+      <h3>The rest of the year</h3>
+      <dl class="rhythm" id="rhythm"></dl>
+    </section>
+
+    <section class="band" id="measured" aria-labelledby="measured-h">
+      <div class="two">
+        <div>
+          <h2 id="measured-h">Measured</h2>
+          <ul id="measured-list"></ul>
+        </div>
+        <div>
+          <h2>Not measured</h2>
+          <ul id="not-measured-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p>Prepared by Santiago. Rules checked against Klaviyo's help centre, the ACMA's spam guidance, the ABAC code and Australia Post's 2026 Christmas lodgement dates. The winery, its customers and its emails are synthetic.</p>
+    </footer>
+  </main>
+</div>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
